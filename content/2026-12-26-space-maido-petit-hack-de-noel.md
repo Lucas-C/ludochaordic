@@ -5,8 +5,8 @@ Status: draft
 ---
 
 <div class="side-by-side">
-  <img alt="" src="images/2026/12/SpaceMaido-front.jpg">
-  <img alt="" src="images/2026/12/SpaceMaido-back.jpg">
+  <a target="_blank" href="images/2026/12/SpaceMaido-front.jpg"><img alt="" src="images/2026/12/SpaceMaido-front.jpg"></a>
+  <a target="_blank" href="images/2026/12/SpaceMaido-back.jpg"><img alt="" src="images/2026/12/SpaceMaido-back.jpg"></a>
 </div>
 
 Pour Noël, j'ai eu envie de faire un petit cadeau vidéo-ludique à ma petite sœur et son compagnon.

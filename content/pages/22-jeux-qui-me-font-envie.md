@@ -69,6 +69,20 @@ Sur cette page, je partage quelques jeux - surtout des jeux de rôle - que j'ai 
     </div>
   </section>
   <section class="uk-width-1-1 uk-width-small-1-2 uk-width-medium-1-3">
+    <h2 class="uk-text-bold uk-text-primary">The Caravan</h2>
+    <img class="uk-align-center" src="images/games-to-test/TheCaravan.webp" alt="">
+    <dl class="uk-description-list-list">
+      <dt>Genre</dt><dd>Dark fantasy poétique</dd>
+      <dt>Pour</dt><dd>1 MJ + 2 à 6 joueurs</dd>
+      <dt>Disponibilité</dt><dd>j'ai le CoreBook</dd>
+    </dl>
+    <div class="uk-thumbnail-caption">
+      <ul>
+        <li><a href="https://xaviiiier.com/thecaravan/">Le jeu sur le site web de son auteur</a></li>
+      </ul>
+    </div>
+  </section>
+  <section class="uk-width-1-1 uk-width-small-1-2 uk-width-medium-1-3">
     <h2 class="uk-text-bold uk-text-primary">Critical : Sanctuaire</h2>
     <img class="uk-align-center" src="images/games-to-test/critical-sanctuaire.jpg" alt="">
     <dl class="uk-description-list-list">

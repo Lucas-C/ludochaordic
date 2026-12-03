@@ -3,7 +3,7 @@ Date: 2026-12-03 11:00
 Tags: lang:fr, livre, procrastination
 ---
 
-![](images/2026/12/EtagereDeLecturesAvecLegendes.jpg)
+[![](images/2026/12/EtagereDeLecturesAvecLegendes.jpg)](images/2026/12/EtagereDeLecturesAvecLegendes.jpg)
 
 Ces dernières années ma pile de « livres à lire » est devenue **deux** piles, puis un carton rempli près de mon lit.
 
