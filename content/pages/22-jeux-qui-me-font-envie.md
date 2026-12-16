@@ -3,6 +3,8 @@ Tags: lang:fr, jeu-de-societe, board-game, jdr, print-play, monopage, gratuit, p
 Slug: jeux-qui-me-font-envie
 ---
 
+<!-- Ajouter : FIASCO -->
+
 Sur cette page, je partage quelques jeux - surtout des jeux de rôle - que j'ai repéré mais que je n'ai pas encore eu l'occasion de tester :
 
 <div class="uk-grid">

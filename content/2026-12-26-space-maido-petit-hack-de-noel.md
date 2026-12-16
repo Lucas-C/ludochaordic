@@ -14,6 +14,13 @@ J'ai adapté le jeu vidéo PICO8 [Space Corgi 2](https://adamatomic.itch.io/spac
 
 Je suis assez content du résultat 😊
 
+J'ai ensuite récidivé en adaptant [Picobalt](https://nibellink.itch.io/picobalt) pour un couple d'amis qui se lancent dans un ultramarathon de 24h l'année prochaine :
+
+<div class="side-by-side">
+  <a target="_blank" href="images/2026/12/SoAndYo-front.jpg"><img alt="" src="images/2026/12/SoAndYo-front.jpg"></a>
+  <a target="_blank" href="images/2026/12/SoAndYo-back.jpg"><img alt="" src="images/2026/12/SoAndYo-back.jpg"></a>
+</div>
+
 <style>
 .side-by-side {
   display: flex;
