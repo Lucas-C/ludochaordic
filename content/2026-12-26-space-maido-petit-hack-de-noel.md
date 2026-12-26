@@ -1,7 +1,6 @@
-Title: Space Maïdo, petit hack de Noël
+Title: Space Maïdo, So & Yo : petits hacks PICO-8 de Noël
 Date: 2026-12-26 19:00
 Tags: lang:fr, graphic-design, personal-project, jeux, hack, prog, indie-game, video-game, PICO-8, Lua, qr-code
-Status: draft
 ---
 
 <div class="side-by-side">
@@ -20,6 +19,9 @@ J'ai ensuite récidivé en adaptant [Picobalt](https://nibellink.itch.io/picobal
   <a target="_blank" href="images/2026/12/SoAndYo-front.jpg"><img alt="" src="images/2026/12/SoAndYo-front.jpg"></a>
   <a target="_blank" href="images/2026/12/SoAndYo-back.jpg"><img alt="" src="images/2026/12/SoAndYo-back.jpg"></a>
 </div>
+
+Lorsque l'on sait programmer en Lua, il est facile de modifier et de personnaliser des jeux PICO-8.
+En plus, je trouve cela très amusant à faire, et ça permet de faire des petits cadeaux vidéoludiques personnalisés fort sympathiques je trouve 🤩
 
 <style>
 .side-by-side {
